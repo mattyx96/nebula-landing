@@ -12,8 +12,7 @@ import {
     SunIcon,
     MoonIcon,
     CodeBracketIcon,
-    ArrowTopRightOnSquareIcon,
-    SparklesIcon
+    ArrowTopRightOnSquareIcon
 } from "@heroicons/react/24/outline";
 
 const FramePanel = dynamic(() => import('nebula-ds-react-library').then(l => l.FramePanel), {
@@ -110,7 +109,7 @@ export default function Home() {
                                 size={isDesktop ? 'M' : 'S'}
                                 rounded="LTop"
                                 variant="standard"
-                                icon={<SparklesIcon />}
+                                icon={<div />}
                                 title="Nebula LCARS"
                             />
                         }
@@ -162,7 +161,7 @@ export default function Home() {
                                     variant="standard"
                                     rounded="R"
                                     className="button-header-large"
-                                    text="v0.2.0"
+                                    text=""
                                 />
                             </>
                         }
@@ -172,14 +171,14 @@ export default function Home() {
                                     size={isDesktop ? 'M' : 'S'}
                                     variant="standard"
                                     className={isDesktop ? 'button-footer-large' : 'button-hidden'}
-                                    text="ONLINE"
+                                    text=""
                                 />
                                 <Button
                                     size={isDesktop ? 'M' : 'S'}
                                     rounded="R"
                                     variant="standard"
                                     className="button-footer-large"
-                                    text="REACT 19"
+                                    text=""
                                 />
                             </>
                         }
@@ -233,15 +232,12 @@ export default function Home() {
                     </div>
 
                     <footer className="landing-footer">
-                        <div className="footer-status-pill">
-                            <span className="status-dot"></span>
-                            <Text variant="caption" className="footer-text">
-                                LCARS INTERFACE SPEC // RETRO-FUTURISTIC UI KIT // REACT 19
-                            </Text>
-                        </div>
+                        <Text variant="caption" className="footer-text">
+                            LCARS INTERFACE SPEC // RETRO-FUTURISTIC UI KIT // REACT 19
+                        </Text>
                     </footer>
                 </main>
             </div>
-        </ThemeProvider>
+        </ThemeProvider >
     );
 }

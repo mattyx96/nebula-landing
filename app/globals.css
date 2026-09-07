@@ -210,37 +210,6 @@ body {
   flex-shrink: 0;
 }
 
-.footer-status-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 4px 14px;
-  border-radius: var(--nb-border-radius-100, 10px);
-  background: var(--nb-background-secondary-default, #57575722);
-  border: 1px solid var(--nb-background-accent-200, #ffffff15);
-}
-
-.status-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background-color: var(--nb-primary-500, #e6873e);
-  box-shadow: 0 0 6px var(--nb-primary-500, #e6873e);
-  animation: pulse-dot 2.5s infinite ease-in-out;
-  flex-shrink: 0;
-}
-
-@keyframes pulse-dot {
-  0%, 100% {
-    opacity: 1;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 0.35;
-    transform: scale(0.85);
-  }
-}
-
 .footer-text {
   opacity: 0.75;
   letter-spacing: 0.09em;
