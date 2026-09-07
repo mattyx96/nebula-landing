@@ -1,10 +1,20 @@
-import type {Metadata} from "next";
-import {Inter} from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Orbitron, Roboto_Mono } from "next/font/google";
 import "./globals.css";
-import "nebula-ds-react-library/style"
+import "nebula-ds-react-library/style";
 import React from "react";
 
-const inter = Inter({subsets: ["latin"]});
+const orbitron = Orbitron({
+  subsets: ["latin"],
+  variable: "--font-orbitron",
+  display: "swap",
+});
+
+const robotoMono = Roboto_Mono({
+  subsets: ["latin"],
+  variable: "--font-roboto-mono",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "Nebula Design System",
@@ -13,25 +23,22 @@ export const metadata: Metadata = {
     icon: "/favicon.ico",
     shortcut: "/favicon-16x16.png",
     apple: "/apple-touch-icon.png",
-  }
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#000000",
 };
 
 export default function RootLayout({
-                                     children,
-                                   }: Readonly<{
+  children,
+}: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-    <head>
-      <link rel="preconnect" href="https://fonts.googleapis.com"/>
-      <link rel="preconnect" href="https://fonts.gstatic.com"/>
-      <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet"/>
-      <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
-            rel="stylesheet"/>
-      <meta name="theme-color" content="#000"/>
-    </head>
-    <body className={inter.className}>{children}</body>
+    <html lang="en" className={`${orbitron.variable} ${robotoMono.variable}`}>
+      <body className={orbitron.className}>{children}</body>
     </html>
   );
 }
+
