@@ -146,7 +146,7 @@ export default function Home() {
                                 </>
                             )
                         }
-                        title="LCARS-01 // WELCOME"
+                        title="Welcome"
                         renderHeader={
                             <>
                                 <IconButton
@@ -221,17 +221,24 @@ export default function Home() {
                     <div className="horizon-container">
                         <Horizon
                             inverse
-                            numLines={12}
-                            lineThickness={10}
-                            distance={14}
+                            numLines={7}
+                            lineThickness={5}
+                            thicknessDecayFactor={0.82}
+                            distance={6}
+                            distanceGrowthFactor={0.6}
+                            height={48}
+                            color={theme === 'dark' ? 'var(--nb-primary-500)' : 'var(--nb-background-contrast-primary-200)'}
                             className="landing-horizon"
                         />
                     </div>
 
                     <footer className="landing-footer">
-                        <Text variant="caption" className="footer-text">
-                            NEBULA DESIGN SYSTEM • RETRO-FUTURISTIC UI KIT FOR REACT • LCARS &amp; BAUHAUS
-                        </Text>
+                        <div className="footer-status-pill">
+                            <span className="status-dot"></span>
+                            <Text variant="caption" className="footer-text">
+                                LCARS INTERFACE SPEC // RETRO-FUTURISTIC UI KIT // REACT 19
+                            </Text>
+                        </div>
                     </footer>
                 </main>
             </div>
