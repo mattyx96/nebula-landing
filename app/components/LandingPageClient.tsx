@@ -9,7 +9,6 @@ import {
   CheckIcon,
   ClipboardDocumentIcon,
   CodeBracketIcon,
-  CubeIcon,
   DocumentTextIcon,
   MoonIcon,
   PaperAirplaneIcon,
@@ -45,7 +44,6 @@ import {
   DOCS_URL,
   getStylePresetMeta,
   GITHUB_URL,
-  SITE_URL,
   STYLE_PRESETS,
 } from '../lib/stylePresets';
 
@@ -272,7 +270,6 @@ export function LandingPageClient() {
       <section className="landing-section" aria-label="Introduction">
         <Panel
           surface="elevated"
-          title="Nebula 2.0"
           headerActions={
             <PanelActionGroup
               items={[
@@ -283,12 +280,6 @@ export function LandingPageClient() {
                   onClick: () => setTheme(theme === 'light' ? 'dark' : 'light'),
                 },
                 {
-                  id: 'migration',
-                  label: '2.0 Migration',
-                  icon: <BookOpenIcon />,
-                  onClick: goToMigration,
-                },
-                {
                   id: 'github',
                   label: 'GitHub',
                   icon: <CodeBracketIcon />,
@@ -296,24 +287,6 @@ export function LandingPageClient() {
                   onClick: () => openExternal(GITHUB_URL),
                 },
               ]}
-              overflowItems={
-                mounted
-                  ? [
-                      {
-                        id: 'presets',
-                        label: 'Style Presets',
-                        icon: <SwatchIcon />,
-                        onClick: () => scrollToSection('nb-style-presets'),
-                      },
-                      {
-                        id: 'docs',
-                        label: 'Storybook Docs',
-                        icon: <ArrowTopRightOnSquareIcon />,
-                        onClick: () => openExternal(DOCS_URL),
-                      },
-                    ]
-                  : undefined
-              }
             />
           }
           leftSideActions={
@@ -321,37 +294,13 @@ export function LandingPageClient() {
               orientation="vertical"
               items={[
                 {
-                  id: 'rail-showcase',
-                  label: 'Interactive Showcase',
-                  icon: <CubeIcon />,
-                  iconOnly: true,
-                  variant: 'outlined',
-                  rounded: 'L',
-                  onClick: () => scrollToSection('nb-showcase'),
-                },
-                {
                   id: 'rail-presets',
                   label: 'Style Presets',
                   icon: <SwatchIcon />,
                   iconOnly: true,
+                  variant: 'outlined',
                   rounded: 'L',
                   onClick: () => scrollToSection('nb-style-presets'),
-                },
-                {
-                  id: 'rail-quickstart',
-                  label: 'Quickstart',
-                  icon: <RocketLaunchIcon />,
-                  iconOnly: true,
-                  rounded: 'L',
-                  onClick: () => scrollToSection('nb-quickstart'),
-                },
-                {
-                  id: 'rail-migration',
-                  label: '2.0 Migration Guide',
-                  icon: <BookOpenIcon />,
-                  iconOnly: true,
-                  rounded: 'L',
-                  onClick: goToMigration,
                 },
               ]}
             />
@@ -362,15 +311,9 @@ export function LandingPageClient() {
                 {
                   id: 'footer-migration',
                   label: '2.0 Migration Guide',
+                  icon: <BookOpenIcon />,
                   variant: 'standard',
                   onClick: goToMigration,
-                },
-                {
-                  id: 'footer-site',
-                  label: 'irongalaxy.space',
-                  variant: 'outlined',
-                  rightIcon: <ArrowTopRightOnSquareIcon />,
-                  onClick: () => openExternal(SITE_URL),
                 },
               ]}
             />
