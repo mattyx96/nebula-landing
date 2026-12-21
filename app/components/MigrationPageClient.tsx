@@ -7,7 +7,6 @@ import {
   Grid,
   Horizon,
   Panel,
-  PanelActionGroup,
   Text,
   ThemeProvider,
   useTheme,
@@ -211,29 +210,25 @@ export function MigrationPageClient() {
 
   return (
     <main className="migration-article">
-      <Panel
-        surface="elevated"
-        title="Nebula 2.0"
-        headerActions={
-          <PanelActionGroup
-            items={[
-              {
-                id: 'back-home',
-                label: 'Home',
-                icon: <ArrowLeftIcon />,
-                onClick: () => router.push('/'),
-              },
-              {
-                id: 'theme-toggle',
-                label: theme === 'light' ? 'Dark' : 'Light',
-                icon: theme === 'light' ? <MoonIcon /> : <SunIcon />,
-                onClick: () => setTheme(theme === 'light' ? 'dark' : 'light'),
-              },
-            ]}
-          />
-        }
-      >
-        <article className="migration-body">
+      <nav className="migration-topbar" aria-label="Migration navigation">
+        <Button
+          variant="text"
+          size="S"
+          leftIcon={<ArrowLeftIcon />}
+          text="Back to Nebula 2.0"
+          onClick={() => router.push('/')}
+        />
+        <Button
+          variant="standard"
+          size="S"
+          rounded="R"
+          leftIcon={theme === 'light' ? <MoonIcon /> : <SunIcon />}
+          text={theme === 'light' ? 'Dark' : 'Light'}
+          onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')}
+        />
+      </nav>
+
+      <article className="migration-body">
           {/* Article Header */}
           <header className="migration-header">
             <span className="landing-eyebrow">
@@ -571,7 +566,6 @@ export function MigrationPageClient() {
             </ul>
           </section>
         </article>
-      </Panel>
 
       <div className="landing-horizon-wrap">
         <Horizon

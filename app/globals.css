@@ -312,6 +312,15 @@
   margin-inline: auto;
 }
 
+.migration-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--nb-3);
+  padding-block-end: var(--nb-4);
+  border-block-end: var(--nb-border-0-5) solid var(--nb-background-accent-200);
+}
+
 .migration-body {
   display: flex;
   flex-direction: column;
