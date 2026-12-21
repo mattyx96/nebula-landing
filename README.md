@@ -29,8 +29,9 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This site is built as a static Next.js export (`out/`) and deployed to **Cloudflare Workers (Static Assets)** at `https://nebula.irongalaxy.space`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Automatic deploys:** `.github/workflows/deploy.yml` builds and uploads a preview version on pull requests to `main`, and deploys production on pushes to `main`.
+- **Manual deploy:** `npm run deploy` (requires `wrangler` authentication).
