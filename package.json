@@ -9,21 +9,20 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@heroicons/react": "^2.1.5",
-    "@react-awesome/use-breakpoint": "^1.0.0",
-    "nebula-ds-react-library": "^0.0.38",
-    "next": "14.2.15",
-    "react": "^18",
-    "react-dom": "^18"
+    "@heroicons/react": "^2.2.0",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "nebula-ds-react-library": "^1.0.1",
+    "next": "15.5.31",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "@types/react": "^18",
-    "@types/react-dom": "^18",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
     "eslint": "^8",
-    "eslint-config-next": "14.2.8",
-    "postcss": "^8",
-    "tailwindcss": "^3.4.1",
+    "eslint-config-next": "15.5.31",
     "typescript": "^5"
   }
 }
